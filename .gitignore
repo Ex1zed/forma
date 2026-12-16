@@ -1,0 +1,8 @@
+.DS_Store
+.env
+.env.*
+*.log
+/Forma.html
+/forma-diary*.json
+/backups/
+/outputs/
